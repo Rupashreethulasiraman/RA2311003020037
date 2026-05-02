@@ -1,6 +1,6 @@
-# AffordMed
 
-AffordMed is a Node.js-based API application designed to manage medical supplies, depots, vehicles, and notifications for an affordable medicine distribution system. It provides RESTful endpoints for handling products, depots, vehicles, and user notifications, with real-time capabilities using WebSockets.
+
+A Node.js-based API application designed to manage medical supplies, depots, vehicles, and notifications for an affordable medicine distribution system. It provides RESTful endpoints for handling products, depots, vehicles, and user notifications, with real-time capabilities using WebSockets.
 
 ## Features
 
