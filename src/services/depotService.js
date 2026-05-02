@@ -1,0 +1,15 @@
+async function fetchDepotData() {
+    return {
+        "depots": [
+            { "ID": 1, "MechanicHours": 60 },
+            { "ID": 2, "MechanicHours": 135 },
+            { "ID": 3, "MechanicHours": 188 },
+            { "ID": 4, "MechanicHours": 97 },
+            { "ID": 5, "MechanicHours": 164 },
+        ]
+    };
+}
+
+module.exports = {
+    fetchDepotData
+};
